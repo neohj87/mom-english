@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "lessons": [
   {
    "id": "L001",
@@ -1461,6 +1461,83 @@
      "pr": "테이스트",
      "ex": "The soup has a good taste.",
      "exKo": "그 국은 좋은 맛이 나요."
+    }
+   ]
+  },
+  {
+   "id": "L020",
+   "step": 20,
+   "level": 2,
+   "topic": "손주와 대화",
+   "date": "2026-11-29",
+   "title": "손주와 다정하게 대화하기",
+   "sentences": [
+    {
+     "en": "Look at this pretty drawing!",
+     "ko": "이 예쁜 그림 좀 봐!",
+     "pr": "룩 애 디스 프리티 드로잉!"
+    },
+    {
+     "en": "What do you want to play?",
+     "ko": "무슨 놀이를 하고 싶니?",
+     "pr": "워 두 유 원 트 투 플레이?"
+    },
+    {
+     "en": "Can you catch the big ball?",
+     "ko": "이 큰 공을 잡을 수 있니?",
+     "pr": "캔 유 캐치 더 빅 볼?"
+    },
+    {
+     "en": "Did you clean up your toys?",
+     "ko": "장난감은 다 치웠니?",
+     "pr": "디쥬 클린 업 유어 토이즈?"
+    },
+    {
+     "en": "I will read a fun story.",
+     "ko": "재밌는 동화를 읽어 줄게.",
+     "pr": "아이 위 리드 어 펀 스토리."
+    },
+    {
+     "en": "Give me a big hug now.",
+     "ko": "이제 할머니 꼭 안아주렴.",
+     "pr": "기브 미 어 빅 허그 나우."
+    }
+   ],
+   "words": [
+    {
+     "en": "toy",
+     "ko": "장난감",
+     "pr": "토이",
+     "ex": "I bought a new toy.",
+     "exKo": "새 장난감을 샀단다."
+    },
+    {
+     "en": "story",
+     "ko": "이야기",
+     "pr": "스토리",
+     "ex": "This story is very fun.",
+     "exKo": "이 이야기는 정말 재밌어."
+    },
+    {
+     "en": "hug",
+     "ko": "안아주다",
+     "pr": "허그",
+     "ex": "Give your grandma a hug.",
+     "exKo": "할머니를 한번 안아주렴."
+    },
+    {
+     "en": "draw",
+     "ko": "그리다",
+     "pr": "드로",
+     "ex": "Can you draw a dog?",
+     "exKo": "강아지를 그릴 수 있니?"
+    },
+    {
+     "en": "smart",
+     "ko": "똑똑한",
+     "pr": "스마트",
+     "ex": "You are very smart, kid.",
+     "exKo": "넌 정말 똑똑하구나."
     }
    ]
   }
