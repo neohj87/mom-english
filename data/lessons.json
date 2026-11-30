@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "lessons": [
   {
    "id": "L001",
@@ -1538,6 +1538,83 @@
      "pr": "스마트",
      "ex": "You are very smart, kid.",
      "exKo": "넌 정말 똑똑하구나."
+    }
+   ]
+  },
+  {
+   "id": "L021",
+   "step": 21,
+   "level": 3,
+   "topic": "여행 계획",
+   "date": "2026-11-30",
+   "title": "이번 여행 계획하기",
+   "sentences": [
+    {
+     "en": "I'm going to travel to Korea next month.",
+     "ko": "저는 다음 달에 한국을 여행할 거예요.",
+     "pr": "아이엠 고잉 투 트래블 투 코리아 넥스트 먼스."
+    },
+    {
+     "en": "I'm going to pack my suitcase tonight.",
+     "ko": "저는 오늘 밤에 가방을 쌀 거예요.",
+     "pr": "아이엠 고잉 투 팩 마이 수트케이스 투나잇."
+    },
+    {
+     "en": "I'm going to take a lot of photos there.",
+     "ko": "거기서 사진을 많이 찍을 예정이에요.",
+     "pr": "아이엠 고잉 투 테이크 어 랏 오브 포토스 데어."
+    },
+    {
+     "en": "I've been there before, but I want to go again.",
+     "ko": "전에 거기에 가봤지만 또 가고 싶어요.",
+     "pr": "아이브 빈 데어 비포, 벗 아이 원트 투 고 어게인."
+    },
+    {
+     "en": "I'm going to buy some gifts for my neighbors.",
+     "ko": "이웃들을 위해 선물을 좀 사려고 해요.",
+     "pr": "아이엠 고잉 투 바이 섬 기프트스 포 마이 네이버스."
+    },
+    {
+     "en": "Would you like to join our fun trip?",
+     "ko": "저희의 즐거운 여행에 함께하시겠어요?",
+     "pr": "우쥬 라이크 투 조인 아워 펀 트립?"
+    }
+   ],
+   "words": [
+    {
+     "en": "trip",
+     "ko": "여행",
+     "pr": "트립",
+     "ex": "We are planning a short trip.",
+     "exKo": "우리는 짧은 여행을 계획하고 있어요."
+    },
+    {
+     "en": "pack",
+     "ko": "짐을 싸다",
+     "pr": "팩",
+     "ex": "I'm going to pack my clothes now.",
+     "exKo": "저는 지금 옷을 싸려고 해요."
+    },
+    {
+     "en": "suitcase",
+     "ko": "여행 가방",
+     "pr": "수트케이스",
+     "ex": "My new suitcase is very light.",
+     "exKo": "제 새 여행 가방은 아주 가벼워요."
+    },
+    {
+     "en": "flight",
+     "ko": "비행편",
+     "pr": "플라이트",
+     "ex": "I'm going to book my flight soon.",
+     "exKo": "저는 곧 비행편을 예약할 거예요."
+    },
+    {
+     "en": "place",
+     "ko": "장소",
+     "pr": "플레이스",
+     "ex": "I want to visit this famous place.",
+     "exKo": "저는 이 유명한 장소에 방문하고 싶어요."
     }
    ]
   }
