@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "lessons": [
   {
    "id": "L001",
@@ -1692,6 +1692,83 @@
      "pr": "보드",
      "ex": "We are ready to board now.",
      "exKo": "우리는 이제 탑승할 준비가 되었어요."
+    }
+   ]
+  },
+  {
+   "id": "L023",
+   "step": 23,
+   "level": 3,
+   "topic": "부탁과 거절",
+   "date": "2026-12-03",
+   "title": "정중하게 부탁하고 거절하기",
+   "sentences": [
+    {
+     "en": "Would you mind taking a photo of us?",
+     "ko": "저희 사진 한 장 찍어 주시겠어요?",
+     "pr": "우쥬 마인드 테이킹 어 포토 오브 어스?"
+    },
+    {
+     "en": "I'd like to ask a small favor from you.",
+     "ko": "당신에게 부탁 하나만 드려도 될까요?",
+     "pr": "아이드 라이크 투 애스크 어 스몰 페이버 프롬 유."
+    },
+    {
+     "en": "I'd love to, but I have another plan.",
+     "ko": "그러고 싶지만, 다른 약속이 있어요.",
+     "pr": "아이드 러브 투, 벗 아이 해브 어너더 플랜."
+    },
+    {
+     "en": "Would you please open the door for me?",
+     "ko": "문 좀 열어 주시겠어요?",
+     "pr": "우쥬 플리즈 오푼 더 도어 포 미?"
+    },
+    {
+     "en": "I'm sorry, but I'm a bit busy now.",
+     "ko": "죄송하지만, 제가 지금 조금 바쁘네요.",
+     "pr": "암 소리, 벗 암 어 빗 비지 나오."
+    },
+    {
+     "en": "I'm afraid I cannot attend the dinner party.",
+     "ko": "아쉽지만 저녁 모임에 참석하지 못할 것 같아요.",
+     "pr": "암 어프레이드 아이 캐놋 어텐드 더 디너 파티."
+    }
+   ],
+   "words": [
+    {
+     "en": "favor",
+     "ko": "부탁",
+     "pr": "페이버",
+     "ex": "Can I ask a quick favor?",
+     "exKo": "간단한 부탁 하나 해도 될까요?"
+    },
+    {
+     "en": "afraid",
+     "ko": "아쉬운, 유감스러운",
+     "pr": "어프레이드",
+     "ex": "I'm afraid I must say no.",
+     "exKo": "아쉽지만 거절해야 할 것 같아요."
+    },
+    {
+     "en": "busy",
+     "ko": "바쁜",
+     "pr": "비지",
+     "ex": "She is very busy this afternoon.",
+     "exKo": "그녀는 오늘 오후에 매우 바쁩니다."
+    },
+    {
+     "en": "polite",
+     "ko": "공손한, 정중한",
+     "pr": "폴라이트",
+     "ex": "He always gives a polite answer.",
+     "exKo": "그는 항상 정중하게 대답합니다."
+    },
+    {
+     "en": "decline",
+     "ko": "거절하다",
+     "pr": "디클라인",
+     "ex": "I had to decline the invitation gently.",
+     "exKo": "나는 그 초대를 부드럽게 거절해야 했다."
     }
    ]
   }
