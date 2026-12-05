@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "lessons": [
   {
    "id": "L001",
@@ -1769,6 +1769,83 @@
      "pr": "디클라인",
      "ex": "I had to decline the invitation gently.",
      "exKo": "나는 그 초대를 부드럽게 거절해야 했다."
+    }
+   ]
+  },
+  {
+   "id": "L024",
+   "step": 24,
+   "level": 3,
+   "topic": "건강 이야기",
+   "date": "2026-12-05",
+   "title": "건강과 몸 상태 이야기",
+   "sentences": [
+    {
+     "en": "I've been having a bad cough for three days.",
+     "ko": "저는 사흘 동안 심한 기침을 하고 있어요.",
+     "pr": "아이브 빈 해빙 어 배드 커프 포 쓰리 데이즈."
+    },
+    {
+     "en": "I'd like to see a doctor for my back.",
+     "ko": "허리가 아파서 의사 진료를 받고 싶어요.",
+     "pr": "아이드 라이크 투 씨 어 닥터 포 마이 백."
+    },
+    {
+     "en": "How long have you had this stomach pain?",
+     "ko": "이 복통이 시작된 지 얼마나 되셨나요?",
+     "pr": "하우 롱 해브 유 해드 디스 스터먹 페인?"
+    },
+    {
+     "en": "I'm going to get plenty of rest this week.",
+     "ko": "저는 이번 주에 충분히 푹 쉴 예정이에요.",
+     "pr": "아임 고잉 투 겟 플렌티 오브 레스트 디스 위크."
+    },
+    {
+     "en": "Would you check my blood pressure right now?",
+     "ko": "지금 제 혈압을 확인해 주실 수 있나요?",
+     "pr": "우쥬 첵 마이 블러드 프레셔 라잇 나우?"
+    },
+    {
+     "en": "The doctor told me to take this after meals.",
+     "ko": "의사 선생님이 식사 후에 이걸 먹으라고 하셨어요.",
+     "pr": "더 닥터 톨드 미 투 테이크 디스 애프터 밀즈."
+    }
+   ],
+   "words": [
+    {
+     "en": "cough",
+     "ko": "기침",
+     "pr": "커프",
+     "ex": "I have a dry cough at night.",
+     "exKo": "저는 밤에 마른기침이 나요."
+    },
+    {
+     "en": "stomach",
+     "ko": "배, 복부",
+     "pr": "스터먹",
+     "ex": "My stomach feels much better now.",
+     "exKo": "이제 배가 훨씬 편안해요."
+    },
+    {
+     "en": "rest",
+     "ko": "휴식, 쉬다",
+     "pr": "레스트",
+     "ex": "You should get some proper rest.",
+     "exKo": "당신은 적절한 휴식을 취해야 해요."
+    },
+    {
+     "en": "pain",
+     "ko": "통증, 아픔",
+     "pr": "페인",
+     "ex": "The doctor checked where the pain was.",
+     "exKo": "의사 선생님은 통증이 있는 곳을 확인하셨어요."
+    },
+    {
+     "en": "fever",
+     "ko": "열, 고열",
+     "pr": "피버",
+     "ex": "Do you still have a mild fever?",
+     "exKo": "아직도 미열이 좀 있으신가요?"
     }
    ]
   }
