@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "lessons": [
   {
    "id": "L001",
@@ -1846,6 +1846,83 @@
      "pr": "피버",
      "ex": "Do you still have a mild fever?",
      "exKo": "아직도 미열이 좀 있으신가요?"
+    }
+   ]
+  },
+  {
+   "id": "L025",
+   "step": 25,
+   "level": 3,
+   "topic": "이웃과 스몰토크",
+   "date": "2026-12-06",
+   "title": "이웃과 다정한 대화",
+   "sentences": [
+    {
+     "en": "I'd like to invite you over for some tea.",
+     "ko": "차 한잔하러 저희 집에 초대하고 싶어요.",
+     "pr": "아이드 라이크 투 인바이트 유 오버 포 썸 티."
+    },
+    {
+     "en": "Would you like to come to our block party?",
+     "ko": "저희 동네 파티에 오시겠어요?",
+     "pr": "우쥬 라이크 투 컴 투 아워 블록 파티?"
+    },
+    {
+     "en": "I've been thinking about planting some trees here.",
+     "ko": "여기에 나무를 좀 심을까 생각 중이었어요.",
+     "pr": "아이브 빈 띵킹 어바웃 플랜팅 썸 트리즈 히어."
+    },
+    {
+     "en": "I'm going to bake some cookies this afternoon.",
+     "ko": "오늘 오후에 쿠키를 좀 구우려고 해요.",
+     "pr": "아임 고잉 투 베이크 썸 쿠키즈 디스 애프터눈."
+    },
+    {
+     "en": "Your yard always looks so neat and clean.",
+     "ko": "댁의 마당은 항상 참 깔끔하고 깨끗해 보여요.",
+     "pr": "유어 야드 올웨이즈 룩스 쏘 니트 앤 클린."
+    },
+    {
+     "en": "Which school does your child go to these days?",
+     "ko": "요즘 아이는 어느 학교에 다니나요?",
+     "pr": "위치 스쿨 더즈 유어 차일드 고 투 디즈 데이즈?"
+    }
+   ],
+   "words": [
+    {
+     "en": "neighbor",
+     "ko": "이웃",
+     "pr": "네이버",
+     "ex": "She is my next-door neighbor.",
+     "exKo": "그녀는 제 바로 옆집 이웃이에요."
+    },
+    {
+     "en": "yard",
+     "ko": "마당",
+     "pr": "야드",
+     "ex": "The kids are playing in the yard.",
+     "exKo": "아이들이 마당에서 놀고 있어요."
+    },
+    {
+     "en": "invite",
+     "ko": "초대하다",
+     "pr": "인바이트",
+     "ex": "I'd like to invite my friends.",
+     "exKo": "친구들을 초대하고 싶어요."
+    },
+    {
+     "en": "bake",
+     "ko": "굽다",
+     "pr": "베이크",
+     "ex": "I'm going to bake fresh bread.",
+     "exKo": "저는 신선한 빵을 구울 거예요."
+    },
+    {
+     "en": "school",
+     "ko": "학교",
+     "pr": "스쿨",
+     "ex": "The school is very close by.",
+     "exKo": "그 학교는 아주 가까워요."
     }
    ]
   }
