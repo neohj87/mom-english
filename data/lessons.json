@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "lessons": [
   {
    "id": "L001",
@@ -1923,6 +1923,83 @@
      "pr": "스쿨",
      "ex": "The school is very close by.",
      "exKo": "그 학교는 아주 가까워요."
+    }
+   ]
+  },
+  {
+   "id": "L026",
+   "step": 26,
+   "level": 3,
+   "topic": "추억 이야기",
+   "date": "2026-12-07",
+   "title": "어릴 적 추억 이야기",
+   "sentences": [
+    {
+     "en": "When I was young, I played outside every single day.",
+     "ko": "제가 어렸을 때는 매일 밖에서 놀았어요.",
+     "pr": "웬 아이 워즈 영, 아이 플레이드 아웃사이드 에브리 싱글 데이."
+    },
+    {
+     "en": "I've been looking at my old photo album lately.",
+     "ko": "저는 최근에 옛날 사진첩을 둘러보고 있어요.",
+     "pr": "아이브 빈 루킹 앳 마이 올드 포토 앨범 레이틀리."
+    },
+    {
+     "en": "I'd like to talk about my sweet childhood memories.",
+     "ko": "저의 달콤한 어린 시절 추억을 이야기하고 싶어요.",
+     "pr": "아이드 라이크 투 토크 어바웃 마이 스위트 차일드후드 메모리즈."
+    },
+    {
+     "en": "My mother used to make traditional snacks for us.",
+     "ko": "저희 어머니는 저희에게 전통 간식을 만들어 주시곤 했어요.",
+     "pr": "마이 머더 유스트 투 메이크 트래디셔널 스낵스 포 어스."
+    },
+    {
+     "en": "Would you like to see these old photos with me?",
+     "ko": "저와 함께 이 옛날 사진들을 보시겠어요?",
+     "pr": "우주 라이크 투 시 디즈 올드 포토스 위드 미?"
+    },
+    {
+     "en": "I'm going to write down my precious memories for everyone.",
+     "ko": "모두를 위해 저의 소중한 추억들을 적어 두려고 해요.",
+     "pr": "아임 고잉 투 라이트 다운 마이 프레셔스 메모리즈 포 에브리원."
+    }
+   ],
+   "words": [
+    {
+     "en": "childhood",
+     "ko": "어린 시절",
+     "pr": "차일드후드",
+     "ex": "Childhood memories are very special.",
+     "exKo": "어린 시절의 추억은 아주 특별해요."
+    },
+    {
+     "en": "memory",
+     "ko": "추억, 기억",
+     "pr": "메모리",
+     "ex": "This photo brings back a good memory.",
+     "exKo": "이 사진은 좋은 추억을 떠올리게 해요."
+    },
+    {
+     "en": "precious",
+     "ko": "소중한",
+     "pr": "프레셔스",
+     "ex": "These old pictures are very precious.",
+     "exKo": "이 옛날 사진들은 매우 소중해요."
+    },
+    {
+     "en": "past",
+     "ko": "과거, 지나간 날",
+     "pr": "패스트",
+     "ex": "I often think about the past.",
+     "exKo": "저는 자주 지나간 날들을 생각해요."
+    },
+    {
+     "en": "remember",
+     "ko": "기억하다",
+     "pr": "리멤버",
+     "ex": "I still remember that quiet village.",
+     "exKo": "저는 아직도 그 조용한 마을을 기억해요."
     }
    ]
   }
