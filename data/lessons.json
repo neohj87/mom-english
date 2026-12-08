@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "lessons": [
   {
    "id": "L001",
@@ -2000,6 +2000,83 @@
      "pr": "리멤버",
      "ex": "I still remember that quiet village.",
      "exKo": "저는 아직도 그 조용한 마을을 기억해요."
+    }
+   ]
+  },
+  {
+   "id": "L027",
+   "step": 27,
+   "level": 3,
+   "topic": "칭찬과 감사",
+   "date": "2026-12-08",
+   "title": "칭찬과 감사 나누기",
+   "sentences": [
+    {
+     "en": "I'd like to thank you for your thoughtful gift.",
+     "ko": "당신의 정성 어린 선물에 감사드리고 싶어요.",
+     "pr": "아이드 라이크 투 땡큐 포 유어 쏘트풀 기프트."
+    },
+    {
+     "en": "I've been wanting to compliment your amazing dress.",
+     "ko": "당신의 멋진 드레스를 칭찬하고 싶었어요.",
+     "pr": "아이브 빈 원팅 투 컴플리먼트 유어 어메이징 드레스."
+    },
+    {
+     "en": "Would you accept this small gift of appreciation?",
+     "ko": "감사의 표시로 드리는 이 작은 선물을 받아주시겠어요?",
+     "pr": "우쥬 악셉트 디스 스몰 기프트 오브 어프리시에이션?"
+    },
+    {
+     "en": "I'm going to send a handwritten thank-you note.",
+     "ko": "정성껏 쓴 감사 카드를 보낼 예정이에요.",
+     "pr": "아임 고잉 투 센드 어 핸드라이튼 땡큐 노트."
+    },
+    {
+     "en": "Thank you so much! You are very welcome.",
+     "ko": "정말 감사합니다! 천만에요, 별말씀을요.",
+     "pr": "땡큐 소 머치! 유 아 베리 웰컴."
+    },
+    {
+     "en": "I've been so touched by your sweet generosity.",
+     "ko": "당신의 다정한 관대함에 정말 감동받았어요.",
+     "pr": "아이브 빈 소 터치드 바이 유어 스위트 제너로시티."
+    }
+   ],
+   "words": [
+    {
+     "en": "compliment",
+     "ko": "칭찬하다",
+     "pr": "컴플리먼트",
+     "ex": "I'd like to compliment your nice style.",
+     "exKo": "당신의 멋진 스타일을 칭찬하고 싶어요."
+    },
+    {
+     "en": "grateful",
+     "ko": "감사하는",
+     "pr": "그레이트풀",
+     "ex": "I've been very grateful for your kindness.",
+     "exKo": "당신의 친절에 정말 감사해하고 있었어요."
+    },
+    {
+     "en": "welcome",
+     "ko": "천만에요",
+     "pr": "웰컴",
+     "ex": "You are always welcome in my home.",
+     "exKo": "우리 집에 언제든 환영합니다."
+    },
+    {
+     "en": "generous",
+     "ko": "아낌없는, 관대한",
+     "pr": "제너러스",
+     "ex": "Thank you for your generous heart.",
+     "exKo": "당신의 넓은 마음에 감사드립니다."
+    },
+    {
+     "en": "appreciate",
+     "ko": "고마워하다",
+     "pr": "어프리시에이트",
+     "ex": "I really appreciate your thoughtful gesture.",
+     "exKo": "당신의 배려 깊은 행동에 진심으로 감사드립니다."
     }
    ]
   }
