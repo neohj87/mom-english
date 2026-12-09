@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "lessons": [
   {
    "id": "L001",
@@ -2077,6 +2077,83 @@
      "pr": "어프리시에이트",
      "ex": "I really appreciate your thoughtful gesture.",
      "exKo": "당신의 배려 깊은 행동에 진심으로 감사드립니다."
+    }
+   ]
+  },
+  {
+   "id": "L028",
+   "step": 28,
+   "level": 3,
+   "topic": "문제 해결",
+   "date": "2026-12-09",
+   "title": "당황하지 않고 문제 해결",
+   "sentences": [
+    {
+     "en": "I'd like to report my lost umbrella, please.",
+     "ko": "제 분실된 우산을 신고하고 싶어요.",
+     "pr": "아이드 라이크 투 리포트 마이 로스트 엄브렐라, 플리즈."
+    },
+    {
+     "en": "Would you check if this dish is correct?",
+     "ko": "이 요리가 맞는지 확인해 주시겠어요?",
+     "pr": "우쥬 첵 이프 디스 디쉬 이즈 커렉트?"
+    },
+    {
+     "en": "I've been looking for my glasses all morning.",
+     "ko": "아침 내내 안경을 찾고 있었어요.",
+     "pr": "아입 빈 루킹 포 마이 글래시즈 올 모닝."
+    },
+    {
+     "en": "I'd like to get what I actually ordered.",
+     "ko": "제가 실제로 주문한 것으로 받고 싶어요.",
+     "pr": "아이드 라이크 투 겟 왓 아이 액추얼리 오더드."
+    },
+    {
+     "en": "Would you assist me with this broken zipper?",
+     "ko": "이 고장 난 지퍼를 좀 봐주시겠어요?",
+     "pr": "우쥬 어시스트 미 위드 디스 브로큰 지퍼?"
+    },
+    {
+     "en": "I'm going to ask the front desk about this.",
+     "ko": "제가 프런트 데스크에 이것에 대해 물어볼게요.",
+     "pr": "아임 고잉 투 애스크 더 프런트 데스크 어바웃 디스."
+    }
+   ],
+   "words": [
+    {
+     "en": "lost",
+     "ko": "분실된, 잃어버린",
+     "pr": "로스트",
+     "ex": "I found a lost puppy on the street.",
+     "exKo": "길에서 길 잃은 강아지를 발견했어요."
+    },
+    {
+     "en": "wrong",
+     "ko": "잘못된",
+     "pr": "롱",
+     "ex": "This receipt has the wrong amount.",
+     "exKo": "이 영수증에 잘못된 금액이 적혀 있어요."
+    },
+    {
+     "en": "assist",
+     "ko": "도와주다, 거들다",
+     "pr": "어시스트",
+     "ex": "Can someone assist me with this box?",
+     "exKo": "누가 이 상자 옮기는 것 좀 도와주실 수 있나요?"
+    },
+    {
+     "en": "report",
+     "ko": "신고하다, 알리다",
+     "pr": "리포트",
+     "ex": "I need to report a missing wallet.",
+     "exKo": "분실된 지갑을 신고해야 해요."
+    },
+    {
+     "en": "mistake",
+     "ko": "실수",
+     "pr": "미스테이크",
+     "ex": "I think there was an honest mistake.",
+     "exKo": "단순한 실수가 있었던 것 같아요."
     }
    ]
   }
