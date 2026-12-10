@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "lessons": [
   {
    "id": "L001",
@@ -2154,6 +2154,83 @@
      "pr": "미스테이크",
      "ex": "I think there was an honest mistake.",
      "exKo": "단순한 실수가 있었던 것 같아요."
+    }
+   ]
+  },
+  {
+   "id": "L029",
+   "step": 29,
+   "level": 3,
+   "topic": "특별한 날",
+   "date": "2026-12-10",
+   "title": "특별한 날 축하하기",
+   "sentences": [
+    {
+     "en": "I'm going to buy a nice present for this holiday.",
+     "ko": "이번 명절에 멋진 선물을 사려고 해요.",
+     "pr": "아임 고잉 투 바이 어 나이스 프레젠트 포 디스 홀리데이."
+    },
+    {
+     "en": "Would you like to come to my birthday party tonight?",
+     "ko": "오늘 밤 제 생일 파티에 오시겠어요?",
+     "pr": "우주 라이크 투 컴 투 마이 버스데이 파티 투나잇?"
+    },
+    {
+     "en": "I've been preparing this special event since last week.",
+     "ko": "저는 지난주부터 이 특별한 행사를 준비해 왔어요.",
+     "pr": "아이브 빈 프리페어링 디스 스페셜 이벤트 싱스 라스트 위크."
+    },
+    {
+     "en": "I'd like to wish you a wonderful holiday season.",
+     "ko": "멋진 연말연시가 되시기를 바랍니다.",
+     "pr": "아이드 라이크 투 위시 유 어 원더풀 홀리데이 시즌."
+    },
+    {
+     "en": "Congratulations on your promotion! I'm so glad for you.",
+     "ko": "승진을 축하해요! 정말 잘됐네요.",
+     "pr": "콘그래츄레이션스 온 유어 프로모션! 아임 소 글래드 포 유."
+    },
+    {
+     "en": "I've been looking forward to this special day.",
+     "ko": "저는 이 특별한 날을 기대해 왔어요.",
+     "pr": "아이브 빈 루킹 포워드 투 디스 스페셜 데이."
+    }
+   ],
+   "words": [
+    {
+     "en": "birthday",
+     "ko": "생일",
+     "pr": "버스데이",
+     "ex": "I'm going to host a birthday party.",
+     "exKo": "저는 생일 파티를 열 예정이에요."
+    },
+    {
+     "en": "holiday",
+     "ko": "명절, 휴일",
+     "pr": "홀리데이",
+     "ex": "I'd like to travel during this holiday.",
+     "exKo": "저는 이번 휴가 동안 여행하고 싶어요."
+    },
+    {
+     "en": "party",
+     "ko": "파티, 모임",
+     "pr": "파티",
+     "ex": "Would you like to come to our party?",
+     "exKo": "저희 파티에 오시겠어요?"
+    },
+    {
+     "en": "wish",
+     "ko": "바라다, 기원하다",
+     "pr": "위시",
+     "ex": "I wish you a very healthy year.",
+     "exKo": "아주 건강한 한 해가 되시길 바라요."
+    },
+    {
+     "en": "festival",
+     "ko": "축제",
+     "pr": "페스티벌",
+     "ex": "I've been to this local music festival.",
+     "exKo": "저는 이 지역 음악 축제에 가본 적이 있어요."
     }
    ]
   }
