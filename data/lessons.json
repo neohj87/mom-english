@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "lessons": [
   {
    "id": "L001",
@@ -2231,6 +2231,83 @@
      "pr": "페스티벌",
      "ex": "I've been to this local music festival.",
      "exKo": "저는 이 지역 음악 축제에 가본 적이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "L030",
+   "step": 30,
+   "level": 3,
+   "topic": "나의 하루",
+   "date": "2026-12-11",
+   "title": "나의 하루 일과",
+   "sentences": [
+    {
+     "en": "I'm going to stretch early in the morning.",
+     "ko": "저는 아침 일찍 스트레칭을 할 거예요.",
+     "pr": "아이름 고잉 투 스트레치 얼리 인 더 머닝."
+    },
+    {
+     "en": "I've been drinking green tea every morning.",
+     "ko": "저는 매일 아침 녹차를 마시고 있어요.",
+     "pr": "아이브 빈 드링크인 그린 티 에브리 머닝."
+    },
+    {
+     "en": "I'd like to prepare a simple meal this evening.",
+     "ko": "오늘 저녁에는 간단한 식사를 준비하고 싶어요.",
+     "pr": "아이드 라이크 투 프릴페어 어 심플 밀 디스 이브닝."
+    },
+    {
+     "en": "Would you turn off the light before sleeping?",
+     "ko": "자기 전에 불 좀 꺼 주시겠어요?",
+     "pr": "우주 턴 오브 더 라이트 비포 슬리핑?"
+    },
+    {
+     "en": "I'm going to write a diary tonight.",
+     "ko": "저는 오늘 밤에 일기를 쓸 거예요.",
+     "pr": "아이름 고잉 투 라이트 어 다이어리 투나잇."
+    },
+    {
+     "en": "I've been reading good books before bedtime.",
+     "ko": "저는 잠들기 전에 좋은 책을 읽고 있어요.",
+     "pr": "아이브 빈 리딩 굿 북스 비포 베드타임."
+    }
+   ],
+   "words": [
+    {
+     "en": "morning",
+     "ko": "아침",
+     "pr": "머닝",
+     "ex": "I feel great every morning.",
+     "exKo": "저는 매일 아침 기분이 좋아요."
+    },
+    {
+     "en": "evening",
+     "ko": "저녁 시간",
+     "pr": "이브닝",
+     "ex": "I enjoy a peaceful evening.",
+     "exKo": "저는 평화로운 저녁을 즐겨요."
+    },
+    {
+     "en": "stretch",
+     "ko": "스트레칭하다",
+     "pr": "스트레치",
+     "ex": "I stretch before getting out of bed.",
+     "exKo": "저는 침대에서 일어나기 전에 스트레칭해요."
+    },
+    {
+     "en": "diary",
+     "ko": "일기",
+     "pr": "다이어리",
+     "ex": "I write in my diary at night.",
+     "exKo": "저는 밤에 일기를 써요."
+    },
+    {
+     "en": "bedtime",
+     "ko": "취침 시간",
+     "pr": "베드타임",
+     "ex": "It is close to bedtime now.",
+     "exKo": "이제 잘 시간에 가까워요."
     }
    ]
   }
