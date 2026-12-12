@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "lessons": [
   {
    "id": "L001",
@@ -2308,6 +2308,83 @@
      "pr": "베드타임",
      "ex": "It is close to bedtime now.",
      "exKo": "이제 잘 시간에 가까워요."
+    }
+   ]
+  },
+  {
+   "id": "L031",
+   "step": 1,
+   "level": 1,
+   "topic": "인사",
+   "date": "2026-12-12",
+   "title": "다정한 매일 인사",
+   "sentences": [
+    {
+     "en": "Good to see you.",
+     "ko": "만나서 반가워요.",
+     "pr": "굿 투 씨 유."
+    },
+    {
+     "en": "How is it going?",
+     "ko": "요즘 어떻게 지내세요?",
+     "pr": "하우 이즈 잇 고잉?"
+    },
+    {
+     "en": "Thank you very much.",
+     "ko": "대단히 감사해요.",
+     "pr": "땡큐 베리 머치."
+    },
+    {
+     "en": "See you very soon.",
+     "ko": "곧 또 만나요.",
+     "pr": "씨 유 베리 순."
+    },
+    {
+     "en": "Take care of yourself.",
+     "ko": "늘 건강 잘 챙기세요.",
+     "pr": "테이크 케어 오브 유어셀프."
+    },
+    {
+     "en": "Good night to you.",
+     "ko": "편안한 밤 보내세요.",
+     "pr": "굿 나이트 투 유."
+    }
+   ],
+   "words": [
+    {
+     "en": "meet",
+     "ko": "만나다",
+     "pr": "밋",
+     "ex": "Nice to meet everybody.",
+     "exKo": "모두 만나서 반가워요."
+    },
+    {
+     "en": "care",
+     "ko": "돌보다, 조심하다",
+     "pr": "케어",
+     "ex": "Please take good care.",
+     "exKo": "부디 몸조심하세요."
+    },
+    {
+     "en": "night",
+     "ko": "밤",
+     "pr": "나이트",
+     "ex": "Have a peaceful night.",
+     "exKo": "평온한 밤 보내세요."
+    },
+    {
+     "en": "soon",
+     "ko": "곧, 조만간",
+     "pr": "순",
+     "ex": "We will talk soon.",
+     "exKo": "우리 곧 이야기해요."
+    },
+    {
+     "en": "much",
+     "ko": "대단히, 많이",
+     "pr": "머치",
+     "ex": "Thank you very much.",
+     "exKo": "대단히 감사합니다."
     }
    ]
   }
