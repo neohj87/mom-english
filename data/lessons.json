@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "lessons": [
   {
    "id": "L001",
@@ -2385,6 +2385,83 @@
      "pr": "머치",
      "ex": "Thank you very much.",
      "exKo": "대단히 감사합니다."
+    }
+   ]
+  },
+  {
+   "id": "L032",
+   "step": 2,
+   "level": 1,
+   "topic": "카페·식당",
+   "date": "2026-12-13",
+   "title": "카페와 식당에서",
+   "sentences": [
+    {
+     "en": "Can I order now?",
+     "ko": "지금 주문할 수 있나요?",
+     "pr": "캔 아이 오더 나우?"
+    },
+    {
+     "en": "I want a sandwich.",
+     "ko": "샌드위치 하나 주세요.",
+     "pr": "아이 원터 샌드위치."
+    },
+    {
+     "en": "Is this very sweet?",
+     "ko": "이거 많이 달콤한가요?",
+     "pr": "이즈 디스 베리 스위트?"
+    },
+    {
+     "en": "Just tea for me.",
+     "ko": "저는 차로 할게요.",
+     "pr": "저스트 티 포 미."
+    },
+    {
+     "en": "We need two spoons.",
+     "ko": "숟가락 두 개 필요해요.",
+     "pr": "위 니드 투 스푼즈."
+    },
+    {
+     "en": "Can we pay here?",
+     "ko": "여기서 계산할 수 있나요?",
+     "pr": "캔 위 페이 히어?"
+    }
+   ],
+   "words": [
+    {
+     "en": "order",
+     "ko": "주문하다",
+     "pr": "오더",
+     "ex": "Can I order?",
+     "exKo": "주문할 수 있나요?"
+    },
+    {
+     "en": "tea",
+     "ko": "차",
+     "pr": "티",
+     "ex": "I want tea.",
+     "exKo": "차를 마시고 싶어요."
+    },
+    {
+     "en": "sweet",
+     "ko": "달콤한",
+     "pr": "스위트",
+     "ex": "This is sweet.",
+     "exKo": "이것은 달콤해요."
+    },
+    {
+     "en": "pay",
+     "ko": "계산하다",
+     "pr": "페이",
+     "ex": "We pay now.",
+     "exKo": "우리가 지금 계산해요."
+    },
+    {
+     "en": "spoon",
+     "ko": "숟가락",
+     "pr": "스푼",
+     "ex": "I need a spoon.",
+     "exKo": "숟가락이 필요해요."
     }
    ]
   }
