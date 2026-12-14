@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "lessons": [
   {
    "id": "L001",
@@ -2462,6 +2462,83 @@
      "pr": "스푼",
      "ex": "I need a spoon.",
      "exKo": "숟가락이 필요해요."
+    }
+   ]
+  },
+  {
+   "id": "L033",
+   "step": 3,
+   "level": 1,
+   "topic": "쇼핑",
+   "date": "2026-12-14",
+   "title": "즐거운 쇼핑 첫걸음",
+   "sentences": [
+    {
+     "en": "Is this on sale?",
+     "ko": "이거 세일하나요?",
+     "pr": "이즈 디스 온 세일?"
+    },
+    {
+     "en": "This is too big.",
+     "ko": "이건 너무 커요.",
+     "pr": "디스 이즈 투 빅."
+    },
+    {
+     "en": "Do you have medium?",
+     "ko": "중간 치수 있나요?",
+     "pr": "두 유 해브 미디엄?"
+    },
+    {
+     "en": "It fits me well.",
+     "ko": "저한테 잘 맞아요.",
+     "pr": "잇 핏츠 미 웰."
+    },
+    {
+     "en": "Can you wrap this?",
+     "ko": "이거 포장해 주실래요?",
+     "pr": "캔 유 랩 디스?"
+    },
+    {
+     "en": "I need a receipt.",
+     "ko": "영수증이 필요해요.",
+     "pr": "아이 니드 어 리시트."
+    }
+   ],
+   "words": [
+    {
+     "en": "sale",
+     "ko": "세일, 할인 판매",
+     "pr": "세일",
+     "ex": "Shoes are on sale.",
+     "exKo": "신발이 세일 중이에요."
+    },
+    {
+     "en": "big",
+     "ko": "큰",
+     "pr": "빅",
+     "ex": "The hat is big.",
+     "exKo": "모자가 커요."
+    },
+    {
+     "en": "fit",
+     "ko": "맞다, 어울리다",
+     "pr": "핏",
+     "ex": "These pants fit well.",
+     "exKo": "이 바지가 잘 맞아요."
+    },
+    {
+     "en": "wrap",
+     "ko": "포장하다",
+     "pr": "랩",
+     "ex": "Please wrap this box.",
+     "exKo": "이 상자를 포장해 주세요."
+    },
+    {
+     "en": "receipt",
+     "ko": "영수증",
+     "pr": "리시트",
+     "ex": "Keep your store receipt.",
+     "exKo": "가게 영수증을 챙기세요."
     }
    ]
   }
