@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "lessons": [
   {
    "id": "L001",
@@ -2539,6 +2539,83 @@
      "pr": "리시트",
      "ex": "Keep your store receipt.",
      "exKo": "가게 영수증을 챙기세요."
+    }
+   ]
+  },
+  {
+   "id": "L034",
+   "step": 4,
+   "level": 1,
+   "topic": "여행·공항",
+   "date": "2026-12-15",
+   "title": "여행 길찾기와 택시",
+   "sentences": [
+    {
+     "en": "Is there a bathroom?",
+     "ko": "화장실이 있나요?",
+     "pr": "이즈 데어 어 바스룸?"
+    },
+    {
+     "en": "I need a cab.",
+     "ko": "택시가 필요해요.",
+     "pr": "아이 니드 어 캡."
+    },
+    {
+     "en": "Please take me here.",
+     "ko": "여기로 데려다주세요.",
+     "pr": "플리즈 테이크 미 히어."
+    },
+    {
+     "en": "Say that again, please.",
+     "ko": "다시 말씀해 주세요.",
+     "pr": "세이 댓 어겐, 플리즈."
+    },
+    {
+     "en": "I do not understand.",
+     "ko": "이해가 안 돼요.",
+     "pr": "아이 두 낫 언더스탠드."
+    },
+    {
+     "en": "Can you speak clearly?",
+     "ko": "또박또박 말해주시겠어요?",
+     "pr": "캔 유 스피크 클리어리?"
+    }
+   ],
+   "words": [
+    {
+     "en": "bathroom",
+     "ko": "화장실",
+     "pr": "바스룸",
+     "ex": "This bathroom is clean.",
+     "exKo": "이 화장실은 깨끗해요."
+    },
+    {
+     "en": "taxi",
+     "ko": "택시",
+     "pr": "택시",
+     "ex": "I see a taxi.",
+     "exKo": "택시가 보여요."
+    },
+    {
+     "en": "driver",
+     "ko": "운전기사",
+     "pr": "드라이버",
+     "ex": "The driver is nice.",
+     "exKo": "운전기사님이 친절해요."
+    },
+    {
+     "en": "again",
+     "ko": "다시",
+     "pr": "어겐",
+     "ex": "Please say it again.",
+     "exKo": "다시 말해 주세요."
+    },
+    {
+     "en": "understand",
+     "ko": "이해하다",
+     "pr": "언더스탠드",
+     "ex": "I understand you well.",
+     "exKo": "잘 이해했어요."
     }
    ]
   }
