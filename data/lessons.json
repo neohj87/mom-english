@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "lessons": [
   {
    "id": "L001",
@@ -2616,6 +2616,83 @@
      "pr": "언더스탠드",
      "ex": "I understand you well.",
      "exKo": "잘 이해했어요."
+    }
+   ]
+  },
+  {
+   "id": "L035",
+   "step": 5,
+   "level": 1,
+   "topic": "병원·약국",
+   "date": "2026-12-16",
+   "title": "병원과 약국에서",
+   "sentences": [
+    {
+     "en": "Where is the pharmacy?",
+     "ko": "약국이 어디에 있나요?",
+     "pr": "웨어 이즈 더 파머시?"
+    },
+    {
+     "en": "Can I see a doctor?",
+     "ko": "진료를 받을 수 있나요?",
+     "pr": "캔 아이 씨 어 닥터?"
+    },
+    {
+     "en": "My back hurts now.",
+     "ko": "지금 허리가 아파요.",
+     "pr": "마이 백 허츠 나우."
+    },
+    {
+     "en": "My throat is sore.",
+     "ko": "목이 따끔거리고 아파요.",
+     "pr": "마이 쓰로트 이즈 소어."
+    },
+    {
+     "en": "I feel very dizzy.",
+     "ko": "너무 어지러워요.",
+     "pr": "아이 필 베리 디지."
+    },
+    {
+     "en": "Do you have pills?",
+     "ko": "먹는 알약이 있나요?",
+     "pr": "두 유 해브 필즈?"
+    }
+   ],
+   "words": [
+    {
+     "en": "doctor",
+     "ko": "의사",
+     "pr": "닥터",
+     "ex": "The doctor is kind.",
+     "exKo": "의사 선생님이 친절해요."
+    },
+    {
+     "en": "pharmacy",
+     "ko": "약국",
+     "pr": "파머시",
+     "ex": "Is the pharmacy open?",
+     "exKo": "약국이 열려 있나요?"
+    },
+    {
+     "en": "hurt",
+     "ko": "아프다",
+     "pr": "허트",
+     "ex": "Does your arm hurt?",
+     "exKo": "팔이 아픈가요?"
+    },
+    {
+     "en": "pill",
+     "ko": "알약",
+     "pr": "필",
+     "ex": "Take one pill now.",
+     "exKo": "지금 알약 하나를 드세요."
+    },
+    {
+     "en": "dizzy",
+     "ko": "어지러운",
+     "pr": "디지",
+     "ex": "Are you dizzy now?",
+     "exKo": "지금 어지러우신가요?"
     }
    ]
   }
