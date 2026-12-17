@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "lessons": [
   {
    "id": "L001",
@@ -2770,6 +2770,83 @@
      "pr": "클린",
      "ex": "I clean every day.",
      "exKo": "저는 매일 청소해요."
+    }
+   ]
+  },
+  {
+   "id": "L037",
+   "step": 7,
+   "level": 1,
+   "topic": "숫자와 돈",
+   "date": "2026-12-18",
+   "title": "숫자와 가격 말하기",
+   "sentences": [
+    {
+     "en": "What is the price?",
+     "ko": "가격이 얼마인가요?",
+     "pr": "왓 이즈 더 프라이스?"
+    },
+    {
+     "en": "That costs fifty cents.",
+     "ko": "그건 50센트예요.",
+     "pr": "댓 코스츠 피프티 센츠."
+    },
+    {
+     "en": "Give me two, please.",
+     "ko": "두 개 주세요.",
+     "pr": "기브 미 투, 플리즈."
+    },
+    {
+     "en": "I need four cups.",
+     "ko": "저는 컵 네 개가 필요해요.",
+     "pr": "아이 니드 포 컵스."
+    },
+    {
+     "en": "I have two coins.",
+     "ko": "저는 동전 두 개가 있어요.",
+     "pr": "아이 해브 투 코인즈."
+    },
+    {
+     "en": "Please press number one.",
+     "ko": "1번을 눌러 주세요.",
+     "pr": "플리즈 프레스 넘버 원."
+    }
+   ],
+   "words": [
+    {
+     "en": "price",
+     "ko": "가격",
+     "pr": "프라이스",
+     "ex": "The price is good.",
+     "exKo": "가격이 좋네요."
+    },
+    {
+     "en": "coin",
+     "ko": "동전",
+     "pr": "코인",
+     "ex": "I have a coin.",
+     "exKo": "동전이 하나 있어요."
+    },
+    {
+     "en": "number",
+     "ko": "번호, 숫자",
+     "pr": "넘버",
+     "ex": "Look at this number.",
+     "exKo": "이 번호를 보세요."
+    },
+    {
+     "en": "cent",
+     "ko": "센트 (동전 단위)",
+     "pr": "센트",
+     "ex": "It is fifty cents.",
+     "exKo": "50센트예요."
+    },
+    {
+     "en": "hundred",
+     "ko": "백, 100",
+     "pr": "헌드레드",
+     "ex": "It is one hundred.",
+     "exKo": "100이에요."
     }
    ]
   }
