@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "lessons": [
   {
    "id": "L001",
@@ -2693,6 +2693,83 @@
      "pr": "디지",
      "ex": "Are you dizzy now?",
      "exKo": "지금 어지러우신가요?"
+    }
+   ]
+  },
+  {
+   "id": "L036",
+   "step": 6,
+   "level": 1,
+   "topic": "가족·일상",
+   "date": "2026-12-17",
+   "title": "가족 소개와 하루 일상",
+   "sentences": [
+    {
+     "en": "This is my husband.",
+     "ko": "이쪽은 제 남편이에요.",
+     "pr": "디스 이즈 마이 허즈번드."
+    },
+    {
+     "en": "I have a sister.",
+     "ko": "저는 여동생이 있어요.",
+     "pr": "아이 해브 어 시스터."
+    },
+    {
+     "en": "Our dog is cute.",
+     "ko": "우리 강아지는 귀여워요.",
+     "pr": "아워 독 이즈 큐트."
+    },
+    {
+     "en": "We eat dinner together.",
+     "ko": "우리는 저녁을 함께 먹어요.",
+     "pr": "위 잇 디너 투게더."
+    },
+    {
+     "en": "I clean the house.",
+     "ko": "저는 집을 청소해요.",
+     "pr": "아이 클린 더 하우스."
+    },
+    {
+     "en": "I stay at home.",
+     "ko": "저는 집에 머물러요.",
+     "pr": "아이 스테이 앳 홈."
+    }
+   ],
+   "words": [
+    {
+     "en": "husband",
+     "ko": "남편",
+     "pr": "허즈번드",
+     "ex": "He is my husband.",
+     "exKo": "그는 제 남편이에요."
+    },
+    {
+     "en": "sister",
+     "ko": "자매, 여동생",
+     "pr": "시스터",
+     "ex": "My sister is kind.",
+     "exKo": "제 여동생은 친절해요."
+    },
+    {
+     "en": "home",
+     "ko": "집",
+     "pr": "홈",
+     "ex": "I am at home.",
+     "exKo": "저는 집에 있어요."
+    },
+    {
+     "en": "dinner",
+     "ko": "저녁 식사",
+     "pr": "디너",
+     "ex": "Dinner is ready now.",
+     "exKo": "저녁 식사가 다 됐어요."
+    },
+    {
+     "en": "clean",
+     "ko": "청소하다",
+     "pr": "클린",
+     "ex": "I clean every day.",
+     "exKo": "저는 매일 청소해요."
     }
    ]
   }
