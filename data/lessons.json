@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "lessons": [
   {
    "id": "L001",
@@ -2847,6 +2847,83 @@
      "pr": "헌드레드",
      "ex": "It is one hundred.",
      "exKo": "100이에요."
+    }
+   ]
+  },
+  {
+   "id": "L038",
+   "step": 8,
+   "level": 1,
+   "topic": "시간과 요일",
+   "date": "2026-12-19",
+   "title": "시간과 요일 묻기",
+   "sentences": [
+    {
+     "en": "What day is it?",
+     "ko": "무슨 요일이에요?",
+     "pr": "왓 데이 이즈 잇?"
+    },
+    {
+     "en": "It is Friday now.",
+     "ko": "지금은 금요일이에요.",
+     "pr": "잇 이즈 프라이데이 나우."
+    },
+    {
+     "en": "It is almost noon.",
+     "ko": "거의 정오예요.",
+     "pr": "잇 이즈 올모스트 눈."
+    },
+    {
+     "en": "It is three thirty.",
+     "ko": "세 시 삼십 분이에요.",
+     "pr": "잇 이즈 쓰리 써티."
+    },
+    {
+     "en": "Are you late now?",
+     "ko": "지금 늦으셨나요?",
+     "pr": "아 유 레이트 나우?"
+    },
+    {
+     "en": "See you on Sunday.",
+     "ko": "일요일에 만나요.",
+     "pr": "씨 유 온 선데이."
+    }
+   ],
+   "words": [
+    {
+     "en": "Friday",
+     "ko": "금요일",
+     "pr": "프라이데이",
+     "ex": "I like Friday.",
+     "exKo": "저는 금요일을 좋아해요."
+    },
+    {
+     "en": "Sunday",
+     "ko": "일요일",
+     "pr": "선데이",
+     "ex": "Sunday is so peaceful.",
+     "exKo": "일요일은 참 평화로워요."
+    },
+    {
+     "en": "noon",
+     "ko": "정오",
+     "pr": "눈",
+     "ex": "Let us eat at noon.",
+     "exKo": "우리 정오에 밥 먹어요."
+    },
+    {
+     "en": "late",
+     "ko": "늦은",
+     "pr": "레이트",
+     "ex": "I am not late.",
+     "exKo": "저 늦지 않았어요."
+    },
+    {
+     "en": "hour",
+     "ko": "한 시간",
+     "pr": "아워",
+     "ex": "Wait for one hour.",
+     "exKo": "한 시간만 기다려 주세요."
     }
    ]
   }
