@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "lessons": [
   {
    "id": "L001",
@@ -2924,6 +2924,83 @@
      "pr": "아워",
      "ex": "Wait for one hour.",
      "exKo": "한 시간만 기다려 주세요."
+    }
+   ]
+  },
+  {
+   "id": "L039",
+   "step": 9,
+   "level": 1,
+   "topic": "날씨와 계절",
+   "date": "2026-12-20",
+   "title": "오늘 날씨 어때요?",
+   "sentences": [
+    {
+     "en": "It is windy outside.",
+     "ko": "밖에는 바람이 불어요.",
+     "pr": "잇 이즈 윈디 아웃사이드."
+    },
+    {
+     "en": "It is snowing now.",
+     "ko": "지금 눈이 와요.",
+     "pr": "잇 이즈 스노잉 나우."
+    },
+    {
+     "en": "I like the fall.",
+     "ko": "저는 가을을 좋아해요.",
+     "pr": "아이 라이크 더 폴."
+    },
+    {
+     "en": "Take your umbrella, please.",
+     "ko": "우산 챙겨 가세요.",
+     "pr": "테이크 유어 엄브렐라, 플리즈."
+    },
+    {
+     "en": "It is so humid.",
+     "ko": "날이 너무 습해요.",
+     "pr": "잇 이즈 쏘 휴미드."
+    },
+    {
+     "en": "It is sunny outside.",
+     "ko": "밖이 아주 화창해요.",
+     "pr": "잇 이즈 써니 아웃사이드."
+    }
+   ],
+   "words": [
+    {
+     "en": "fall",
+     "ko": "가을",
+     "pr": "폴",
+     "ex": "I like the fall.",
+     "exKo": "저는 가을을 좋아해요."
+    },
+    {
+     "en": "snow",
+     "ko": "눈",
+     "pr": "스노우",
+     "ex": "Look at the snow.",
+     "exKo": "눈을 보세요."
+    },
+    {
+     "en": "windy",
+     "ko": "바람 부는",
+     "pr": "윈디",
+     "ex": "It is windy outside.",
+     "exKo": "밖에는 바람이 불어요."
+    },
+    {
+     "en": "umbrella",
+     "ko": "우산",
+     "pr": "엄브렐라",
+     "ex": "Take your umbrella, please.",
+     "exKo": "우산 챙겨 가세요."
+    },
+    {
+     "en": "sunny",
+     "ko": "화창한",
+     "pr": "써니",
+     "ex": "It is sunny outside.",
+     "exKo": "밖이 아주 화창해요."
     }
    ]
   }
