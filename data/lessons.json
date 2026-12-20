@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "lessons": [
   {
    "id": "L001",
@@ -3001,6 +3001,83 @@
      "pr": "써니",
      "ex": "It is sunny outside.",
      "exKo": "밖이 아주 화창해요."
+    }
+   ]
+  },
+  {
+   "id": "L040",
+   "step": 10,
+   "level": 1,
+   "topic": "기분 말하기",
+   "date": "2026-12-21",
+   "title": "오늘 기분 어때요?",
+   "sentences": [
+    {
+     "en": "How do you feel?",
+     "ko": "기분이 어떠세요?",
+     "pr": "하우 두 유 필?"
+    },
+    {
+     "en": "I am really happy.",
+     "ko": "저 정말 행복해요.",
+     "pr": "아이 엠 리얼리 해피."
+    },
+    {
+     "en": "I feel very tired.",
+     "ko": "저 많이 피곤해요.",
+     "pr": "아이 필 베리 타이어드."
+    },
+    {
+     "en": "Are you feeling hungry?",
+     "ko": "배고프신가요?",
+     "pr": "아 유 필링 헝그리?"
+    },
+    {
+     "en": "Why are you worried?",
+     "ko": "왜 걱정하세요?",
+     "pr": "와이 아 유 워리드?"
+    },
+    {
+     "en": "We are so excited.",
+     "ko": "저희 정말 신나요.",
+     "pr": "위 아 쏘 익사이티드."
+    }
+   ],
+   "words": [
+    {
+     "en": "feel",
+     "ko": "느끼다, 기분이다",
+     "pr": "필",
+     "ex": "I feel great.",
+     "exKo": "기분이 아주 좋아요."
+    },
+    {
+     "en": "glad",
+     "ko": "기쁜, 다행인",
+     "pr": "글래드",
+     "ex": "I am glad.",
+     "exKo": "정말 다행이에요."
+    },
+    {
+     "en": "good",
+     "ko": "좋은",
+     "pr": "굿",
+     "ex": "I feel good.",
+     "exKo": "기분이 좋아요."
+    },
+    {
+     "en": "nervous",
+     "ko": "긴장한, 떨리는",
+     "pr": "너버스",
+     "ex": "Do not be nervous.",
+     "exKo": "긴장하지 마세요."
+    },
+    {
+     "en": "calm",
+     "ko": "차분한, 침착한",
+     "pr": "캄",
+     "ex": "Please stay calm.",
+     "exKo": "마음을 편히 가지세요."
     }
    ]
   }
