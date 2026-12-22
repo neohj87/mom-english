@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "lessons": [
   {
    "id": "L001",
@@ -3078,6 +3078,83 @@
      "pr": "캄",
      "ex": "Please stay calm.",
      "exKo": "마음을 편히 가지세요."
+    }
+   ]
+  },
+  {
+   "id": "L041",
+   "step": 11,
+   "level": 2,
+   "topic": "자기소개",
+   "date": "2026-12-22",
+   "title": "반가운 자기소개",
+   "sentences": [
+    {
+     "en": "You can call me Grace.",
+     "ko": "저를 그레이스라고 부르시면 돼요.",
+     "pr": "유 캔 콜 미 그레이스."
+    },
+    {
+     "en": "I come from Busan, Korea.",
+     "ko": "저는 한국 부산 출신이에요.",
+     "pr": "아이 컴 프롬 부산, 코리아."
+    },
+    {
+     "en": "I enjoy listening to music.",
+     "ko": "저는 음악 듣는 것을 즐겨요.",
+     "pr": "아이 엔조이 리스닝 투 뮤직."
+    },
+    {
+     "en": "I teach Korean to students.",
+     "ko": "저는 학생들에게 한국어를 가르쳐요.",
+     "pr": "아이 티치 코리안 투 스튜던츠."
+    },
+    {
+     "en": "What do you like doing?",
+     "ko": "어떤 것을 하는 걸 좋아하세요?",
+     "pr": "왓 두 유 라이크 두잉?"
+    },
+    {
+     "en": "Where are you from originally?",
+     "ko": "원래 어디 출신이세요?",
+     "pr": "웨어 아 유 프롬 어리지널리?"
+    }
+   ],
+   "words": [
+    {
+     "en": "music",
+     "ko": "음악",
+     "pr": "뮤직",
+     "ex": "I like listening to music.",
+     "exKo": "저는 음악 듣는 것을 좋아해요."
+    },
+    {
+     "en": "teach",
+     "ko": "가르치다",
+     "pr": "티치",
+     "ex": "I teach Korean every week.",
+     "exKo": "저는 매주 한국어를 가르쳐요."
+    },
+    {
+     "en": "student",
+     "ko": "학생",
+     "pr": "스튜던트",
+     "ex": "She is a good student.",
+     "exKo": "그녀는 훌륭한 학생이에요."
+    },
+    {
+     "en": "enjoy",
+     "ko": "즐기다",
+     "pr": "엔조이",
+     "ex": "I enjoy walking every morning.",
+     "exKo": "저는 매일 아침 산책을 즐겨요."
+    },
+    {
+     "en": "town",
+     "ko": "동네, 마을",
+     "pr": "타운",
+     "ex": "I love my small town.",
+     "exKo": "저는 우리 작은 동네를 좋아해요."
     }
    ]
   }
