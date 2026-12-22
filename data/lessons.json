@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "lessons": [
   {
    "id": "L001",
@@ -3155,6 +3155,83 @@
      "pr": "타운",
      "ex": "I love my small town.",
      "exKo": "저는 우리 작은 동네를 좋아해요."
+    }
+   ]
+  },
+  {
+   "id": "L042",
+   "step": 12,
+   "level": 2,
+   "topic": "길 묻기",
+   "date": "2026-12-23",
+   "title": "길 물어보기",
+   "sentences": [
+    {
+     "en": "How do I get there?",
+     "ko": "거기에 어떻게 가나요?",
+     "pr": "하우 두 아이 겟 데어?"
+    },
+    {
+     "en": "Is it across the street?",
+     "ko": "길 건너편에 있나요?",
+     "pr": "이즈 잇 어크로스 더 스트리트?"
+    },
+    {
+     "en": "You can see that tall building.",
+     "ko": "저 높은 건물이 보이실 거예요.",
+     "pr": "유 캔 씨 댓 톨 빌딩."
+    },
+    {
+     "en": "I want to find this address.",
+     "ko": "이 주소를 찾고 싶어요.",
+     "pr": "아이 원트 투 파인드 디스 어드레스."
+    },
+    {
+     "en": "Cross the street at the light.",
+     "ko": "신호등에서 길을 건너세요.",
+     "pr": "크로스 더 스트리트 앳 더 라이트."
+    },
+    {
+     "en": "It is behind the post office.",
+     "ko": "우체국 바로 뒤에 있어요.",
+     "pr": "잇 이즈 비하인드 더 포스트 오피스."
+    }
+   ],
+   "words": [
+    {
+     "en": "street",
+     "ko": "거리, 길",
+     "pr": "스트리트",
+     "ex": "Look across the street.",
+     "exKo": "길 건너편을 보세요."
+    },
+    {
+     "en": "corner",
+     "ko": "길모퉁이, 코너",
+     "pr": "코너",
+     "ex": "Wait at the street corner.",
+     "exKo": "길모퉁이에서 기다리세요."
+    },
+    {
+     "en": "building",
+     "ko": "건물",
+     "pr": "빌딩",
+     "ex": "Enter the tall building.",
+     "exKo": "높은 건물로 들어가세요."
+    },
+    {
+     "en": "across",
+     "ko": "건너편에, 맞은편에",
+     "pr": "어크로스",
+     "ex": "The store is across from here.",
+     "exKo": "가게는 여기서 건너편에 있어요."
+    },
+    {
+     "en": "find",
+     "ko": "찾다",
+     "pr": "파인드",
+     "ex": "Can you find this location?",
+     "exKo": "이 위치를 찾으실 수 있나요?"
     }
    ]
   }
