@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "lessons": [
   {
    "id": "L001",
@@ -3232,6 +3232,83 @@
      "pr": "파인드",
      "ex": "Can you find this location?",
      "exKo": "이 위치를 찾으실 수 있나요?"
+    }
+   ]
+  },
+  {
+   "id": "L043",
+   "step": 13,
+   "level": 2,
+   "topic": "대중교통",
+   "date": "2026-12-24",
+   "title": "대중교통 이용하기",
+   "sentences": [
+    {
+     "en": "Where do I transfer here?",
+     "ko": "여기서 어디서 갈아타나요?",
+     "pr": "웨어 두 아이 트랜스퍼 히어?"
+    },
+    {
+     "en": "What is the bus fare?",
+     "ko": "버스 요금이 얼마인가요?",
+     "pr": "왓 이즈 더 버스 페어?"
+    },
+    {
+     "en": "Could you show me the map?",
+     "ko": "지도를 보여주실 수 있나요?",
+     "pr": "쿠쥬 쇼 미 더 맵?"
+    },
+    {
+     "en": "Which exit goes to the park?",
+     "ko": "어느 출구가 공원으로 가나요?",
+     "pr": "위치 엑시트 고즈 투 더 파크?"
+    },
+    {
+     "en": "Can I take this seat?",
+     "ko": "이 자리에 앉아도 될까요?",
+     "pr": "캔 아이 테이크 디스 시트?"
+    },
+    {
+     "en": "Does this train go downtown?",
+     "ko": "이 열차가 시내로 가나요?",
+     "pr": "더즈 디스 트레인 고 다운타운?"
+    }
+   ],
+   "words": [
+    {
+     "en": "transfer",
+     "ko": "갈아타다, 환승하다",
+     "pr": "트랜스퍼",
+     "ex": "I want to transfer here.",
+     "exKo": "여기서 환승하고 싶어요."
+    },
+    {
+     "en": "fare",
+     "ko": "교통 요금",
+     "pr": "페어",
+     "ex": "What is the bus fare?",
+     "exKo": "버스 요금이 얼마인가요?"
+    },
+    {
+     "en": "exit",
+     "ko": "출구",
+     "pr": "엑시트",
+     "ex": "Where is the main exit?",
+     "exKo": "주 출구가 어디인가요?"
+    },
+    {
+     "en": "seat",
+     "ko": "좌석, 자리",
+     "pr": "시트",
+     "ex": "Can I take this seat?",
+     "exKo": "이 자리에 앉아도 될까요?"
+    },
+    {
+     "en": "map",
+     "ko": "지도",
+     "pr": "맵",
+     "ex": "I need a transit map.",
+     "exKo": "대중교통 지도가 필요해요."
     }
    ]
   }
