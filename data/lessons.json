@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "lessons": [
   {
    "id": "L001",
@@ -3309,6 +3309,83 @@
      "pr": "맵",
      "ex": "I need a transit map.",
      "exKo": "대중교통 지도가 필요해요."
+    }
+   ]
+  },
+  {
+   "id": "L044",
+   "step": 14,
+   "level": 2,
+   "topic": "호텔",
+   "date": "2026-12-25",
+   "title": "호텔에서 필요한 표현",
+   "sentences": [
+    {
+     "en": "I would like to check in, please.",
+     "ko": "체크인하고 싶어요.",
+     "pr": "아이 우드 라이크 투 체크 인, 플리즈."
+    },
+    {
+     "en": "How do I connect to the Wi-Fi?",
+     "ko": "와이파이에 어떻게 연결하나요?",
+     "pr": "하우 두 아이 커넥트 투 더 와이파이?"
+    },
+    {
+     "en": "Could I get two extra towels?",
+     "ko": "여분의 수건 두 개를 받을 수 있을까요?",
+     "pr": "쿠드 아이 겟 투 엑스트라 타월스?"
+    },
+    {
+     "en": "The Wi-Fi connection is very good.",
+     "ko": "와이파이 연결이 매우 좋아요.",
+     "pr": "더 와이파이 커넥션 이즈 베리 굿."
+    },
+    {
+     "en": "When do you serve breakfast here?",
+     "ko": "여기서 아침 식사는 언제 제공되나요?",
+     "pr": "웬 두 유 서브 브렉퍼스트 히어?"
+    },
+    {
+     "en": "We really enjoyed our stay here.",
+     "ko": "여기서 정말 즐겁게 머물렀어요.",
+     "pr": "위 리얼리 인조이드 아워 스테이 히어."
+    }
+   ],
+   "words": [
+    {
+     "en": "check",
+     "ko": "체크하다, 확인하다",
+     "pr": "체크",
+     "ex": "I want to check this.",
+     "exKo": "이것을 확인하고 싶어요."
+    },
+    {
+     "en": "wifi",
+     "ko": "와이파이",
+     "pr": "와이파이",
+     "ex": "Is the Wi-Fi free?",
+     "exKo": "와이파이는 무료인가요?"
+    },
+    {
+     "en": "extra",
+     "ko": "여분의, 추가의",
+     "pr": "엑스트라",
+     "ex": "We need an extra pillow.",
+     "exKo": "저희는 여분의 베개가 필요해요."
+    },
+    {
+     "en": "serve",
+     "ko": "제공하다",
+     "pr": "서브",
+     "ex": "They serve good food here.",
+     "exKo": "여기는 좋은 음식을 제공해요."
+    },
+    {
+     "en": "lobby",
+     "ko": "로비",
+     "pr": "로비",
+     "ex": "I am in the lobby now.",
+     "exKo": "저는 지금 로비에 있어요."
     }
    ]
   }
