@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lessons": [
   {
    "id": "L001",
@@ -3386,6 +3386,83 @@
      "pr": "로비",
      "ex": "I am in the lobby now.",
      "exKo": "저는 지금 로비에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "L045",
+   "step": 15,
+   "level": 2,
+   "topic": "식당 심화",
+   "date": "2026-12-26",
+   "title": "식당에서 맞춤 주문하기",
+   "sentences": [
+    {
+     "en": "We booked a table for three.",
+     "ko": "저희 세 명 자리 예약했어요.",
+     "pr": "위 북트 어 테이블 포 쓰리."
+    },
+    {
+     "en": "What is your most popular dish?",
+     "ko": "여기서 가장 인기 있는 요리가 뭐예요?",
+     "pr": "왓 이즈 유어 모스트 파퓰러 디쉬?"
+    },
+    {
+     "en": "Does this have any peanuts inside?",
+     "ko": "이 안에 땅콩이 들어가 있나요?",
+     "pr": "더즈 디스 해브 애니 피넛츠 인사이드?"
+    },
+    {
+     "en": "I cannot eat any shrimp.",
+     "ko": "저는 새우를 전혀 못 먹어요.",
+     "pr": "아이 캐낫 잇 애니 쉬림프."
+    },
+    {
+     "en": "Can you make it very mild?",
+     "ko": "아주 순한 맛으로 해주시겠어요?",
+     "pr": "캔 유 메이크 잇 베리 마일드?"
+    },
+    {
+     "en": "Could we sit by the window?",
+     "ko": "창가 자리에 앉을 수 있을까요?",
+     "pr": "쿠드 위 싯 바이 더 윈도우?"
+    }
+   ],
+   "words": [
+    {
+     "en": "popular",
+     "ko": "인기 있는",
+     "pr": "파퓰러",
+     "ex": "This soup is very popular.",
+     "exKo": "이 수프는 아주 인기가 많아요."
+    },
+    {
+     "en": "dish",
+     "ko": "요리",
+     "pr": "디쉬",
+     "ex": "I love this chicken dish.",
+     "exKo": "저는 이 닭고기 요리를 좋아해요."
+    },
+    {
+     "en": "peanut",
+     "ko": "땅콩",
+     "pr": "피넛",
+     "ex": "Does this contain any peanut?",
+     "exKo": "여기에 땅콩이 들어가 있나요?"
+    },
+    {
+     "en": "shrimp",
+     "ko": "새우",
+     "pr": "쉬림프",
+     "ex": "We want more fried shrimp.",
+     "exKo": "저희는 새우튀김을 더 원해요."
+    },
+    {
+     "en": "mild",
+     "ko": "순한 맛의",
+     "pr": "마일드",
+     "ex": "I prefer a mild flavor.",
+     "exKo": "저는 순한 맛을 더 좋아해요."
     }
    ]
   }
